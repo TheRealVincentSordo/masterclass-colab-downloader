@@ -1,0 +1,14 @@
+# never commit session material
+cookies.json
+cookies.txt
+profile.json
+.masterclass/
+# local scratch
+downloads/
+*.m4a
+*.mp3
+*.opus
+*.mp4
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
